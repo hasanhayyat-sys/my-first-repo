@@ -1,2 +1,2 @@
 # my-first-repo
-learning
+learning Git
