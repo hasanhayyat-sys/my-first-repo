@@ -1,0 +1,1278 @@
+- generic [ref=e44]:
+  - generic [ref=e45]:
+    - link "logo-icon" [ref=e46] [cursor=pointer]:
+      - /url: /dashboard
+      - img "logo-icon" [ref=e47]
+    - generic [ref=e48]:
+      - img [ref=e50] [cursor=pointer]
+      - generic [ref=e52]:
+        - link "helpNormal" [ref=e53] [cursor=pointer]:
+          - /url: "https://customscloud.freshdesk.com/support/home  "
+          - img "helpNormal" [ref=e54]
+        - generic "Applications" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+        - button "iWiz" [ref=e68] [cursor=pointer]:
+          - img [ref=e69]
+          - text: iWiz
+        - link "M" [ref=e74] [cursor=pointer]:
+          - /url: /profile/52
+          - generic [ref=e76]: M
+        - link "Logout" [ref=e78] [cursor=pointer]:
+          - /url: javascript:;
+          - img [ref=e79]
+  - generic [ref=e84]:
+    - list [ref=e85]:
+      - listitem [ref=e86]:
+        - img "Bookmarks" [ref=e89] [cursor=pointer]
+      - listitem [ref=e91]:
+        - img "UK Filings" [ref=e94] [cursor=pointer]
+      - listitem [ref=e95]:
+        - img "EU Filings" [ref=e98] [cursor=pointer]
+      - listitem [ref=e99]:
+        - img "Automation" [ref=e102] [cursor=pointer]
+      - listitem [ref=e103]:
+        - img "GTM" [ref=e106] [cursor=pointer]
+      - listitem [ref=e107]:
+        - img "Reporting" [ref=e110] [cursor=pointer]
+      - listitem [ref=e111]:
+        - img "Configurations" [ref=e114] [cursor=pointer]
+    - button "Toggle sidebar" [ref=e115] [cursor=pointer]:
+      - img "Toggle sidebar" [ref=e116]
+  - generic [ref=e121]:
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - heading "CDS Dashboard" [level=2] [ref=e124]
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - button " Import Declaration" [ref=e127] [cursor=pointer]:
+              - generic [ref=e128]: 
+              - text: Import Declaration
+            - button " Export Declaration" [ref=e129] [cursor=pointer]:
+              - generic [ref=e130]: 
+              - text: Export Declaration
+          - button " Upload File" [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: 
+            - text: Upload File
+      - generic [ref=e135]:
+        - generic "All Declarations" [ref=e136] [cursor=pointer]
+        - generic "IMPORT" [ref=e137] [cursor=pointer]: Import
+        - generic "EXPORT" [ref=e138] [cursor=pointer]: Export
+        - generic "Templates" [ref=e139] [cursor=pointer]
+        - generic "Archived Declarations" [ref=e140] [cursor=pointer]: Archived
+        - generic "Air Consignments" [ref=e141] [cursor=pointer]
+        - generic "Pre Arrival Entries" [ref=e142] [cursor=pointer]: Pre Arrival
+        - generic "Cleared Consignment" [ref=e143] [cursor=pointer]
+        - generic "Obligatory Logistics Envelope" [ref=e144] [cursor=pointer]: ELO
+    - generic [ref=e147]:
+      - generic [ref=e148]:
+        - generic [ref=e150]:
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - textbox "Search" [ref=e153]
+              - img "Filter" [ref=e155] [cursor=pointer]
+            - img "Download"
+          - list [ref=e158]:
+            - listitem [ref=e159]:
+              - button "ILE Services " [ref=e160] [cursor=pointer]:
+                - text: ILE Services
+                - generic [ref=e161]: 
+            - text:    
+            - listitem [ref=e162]:
+              - button "Settings" [ref=e163] [cursor=pointer]
+        - generic [ref=e167]:
+          - table [ref=e168]:
+            - rowgroup [ref=e169]:
+              - row "# Declaration Type table-arrow MRN No table-arrow Item Quantity table-arrow Trader Reference Number table-arrow Status Consignee Submitted At table-arrow Updated At table-arrow Created By Updated By Submitted By Departed At table-arrow Form Type TOTAL VAT table-arrow TOTAL DUTY table-arrow Total Parcel Value table-arrow Payment Reference Number table-arrow Total Package Quantity table-arrow UCN table-arrow Internal Job Reference table-arrow SRF table-arrow HAWB table-arrow SHD table-arrow AOR table-arrow MAWB table-arrow Consignor Consignor" [ref=e170]:
+                - columnheader [ref=e171] [cursor=pointer]:
+                  - checkbox [ref=e172]
+                - columnheader "#" [ref=e173] [cursor=pointer]
+                - columnheader "Declaration Type table-arrow" [ref=e174] [cursor=pointer]:
+                  - text: Declaration Type
+                  - button "table-arrow" [ref=e175]:
+                    - img "table-arrow" [ref=e176]
+                  - text:  
+                - columnheader "MRN No table-arrow" [ref=e177] [cursor=pointer]:
+                  - text: MRN No
+                  - button "table-arrow" [ref=e178]:
+                    - img "table-arrow" [ref=e179]
+                  - text:  
+                - columnheader "Item Quantity table-arrow" [ref=e180] [cursor=pointer]:
+                  - text: Item Quantity
+                  - button "table-arrow" [ref=e181]:
+                    - img "table-arrow" [ref=e182]
+                  - text:  
+                - columnheader "Trader Reference Number table-arrow" [ref=e183] [cursor=pointer]:
+                  - text: Trader Reference Number
+                  - button "table-arrow" [ref=e184]:
+                    - img "table-arrow" [ref=e185]
+                  - text:  
+                - columnheader "Status" [ref=e186] [cursor=pointer]:
+                  - text: Status
+                  - button
+                - columnheader "Consignee" [ref=e187] [cursor=pointer]:
+                  - text: Consignee
+                  - button
+                - columnheader "Submitted At table-arrow" [ref=e188] [cursor=pointer]:
+                  - text: Submitted At
+                  - button "table-arrow" [ref=e189]:
+                    - img "table-arrow" [ref=e190]
+                  - text:  
+                - columnheader "Updated At table-arrow" [ref=e191] [cursor=pointer]:
+                  - text: Updated At
+                  - button "table-arrow" [ref=e192]:
+                    - img "table-arrow" [ref=e193]
+                  - text:  
+                - columnheader "Created By" [ref=e194] [cursor=pointer]:
+                  - text: Created By
+                  - button
+                - columnheader "Updated By" [ref=e195] [cursor=pointer]:
+                  - text: Updated By
+                  - button
+                - columnheader "Submitted By" [ref=e196] [cursor=pointer]:
+                  - text: Submitted By
+                  - button
+                - columnheader "Departed At table-arrow" [ref=e197] [cursor=pointer]:
+                  - text: Departed At
+                  - button "table-arrow" [ref=e198]:
+                    - img "table-arrow" [ref=e199]
+                  - text:  
+                - columnheader "Form Type" [ref=e200] [cursor=pointer]:
+                  - text: Form Type
+                  - button
+                - columnheader "TOTAL VAT table-arrow" [ref=e201] [cursor=pointer]:
+                  - text: TOTAL VAT
+                  - button "table-arrow" [ref=e202]:
+                    - img "table-arrow" [ref=e203]
+                  - text:  
+                - columnheader "TOTAL DUTY table-arrow" [ref=e204] [cursor=pointer]:
+                  - text: TOTAL DUTY
+                  - button "table-arrow" [ref=e205]:
+                    - img "table-arrow" [ref=e206]
+                  - text:  
+                - columnheader "Total Parcel Value table-arrow" [ref=e207] [cursor=pointer]:
+                  - text: Total Parcel Value
+                  - button "table-arrow" [ref=e208]:
+                    - img "table-arrow" [ref=e209]
+                  - text:  
+                - columnheader "Payment Reference Number table-arrow" [ref=e210] [cursor=pointer]:
+                  - text: Payment Reference Number
+                  - button "table-arrow" [ref=e211]:
+                    - img "table-arrow" [ref=e212]
+                  - text:  
+                - columnheader "Total Package Quantity table-arrow" [ref=e213] [cursor=pointer]:
+                  - text: Total Package Quantity
+                  - button "table-arrow" [ref=e214]:
+                    - img "table-arrow" [ref=e215]
+                  - text:  
+                - columnheader "UCN table-arrow" [ref=e216] [cursor=pointer]:
+                  - text: UCN
+                  - button "table-arrow" [ref=e217]:
+                    - img "table-arrow" [ref=e218]
+                  - text:  
+                - columnheader "Internal Job Reference table-arrow" [ref=e219] [cursor=pointer]:
+                  - text: Internal Job Reference
+                  - button "table-arrow" [ref=e220]:
+                    - img "table-arrow" [ref=e221]
+                  - text:  
+                - columnheader "SRF table-arrow" [ref=e222] [cursor=pointer]:
+                  - text: SRF
+                  - button "table-arrow" [ref=e223]:
+                    - img "table-arrow" [ref=e224]
+                  - text:  
+                - columnheader "HAWB table-arrow" [ref=e225] [cursor=pointer]:
+                  - text: HAWB
+                  - button "table-arrow" [ref=e226]:
+                    - img "table-arrow" [ref=e227]
+                  - text:  
+                - columnheader "SHD table-arrow" [ref=e228] [cursor=pointer]:
+                  - text: SHD
+                  - button "table-arrow" [ref=e229]:
+                    - img "table-arrow" [ref=e230]
+                  - text:  
+                - columnheader "AOR table-arrow" [ref=e231] [cursor=pointer]:
+                  - text: AOR
+                  - button "table-arrow" [ref=e232]:
+                    - img "table-arrow" [ref=e233]
+                  - text:  
+                - columnheader "MAWB table-arrow" [ref=e234] [cursor=pointer]:
+                  - text: MAWB
+                  - button "table-arrow" [ref=e235]:
+                    - img "table-arrow" [ref=e236]
+                  - text:  
+                - columnheader "Consignor" [ref=e237] [cursor=pointer]:
+                  - text: Consignor
+                  - button
+                - columnheader "Consignor" [ref=e238] [cursor=pointer]:
+                  - text: Consignor
+                  - button
+            - rowgroup [ref=e239]:
+              - row "1 Import 0 IMAH9TEQL84W Draft 12/04/26 07:00:46 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e240]:
+                - cell [ref=e241]:
+                  - checkbox [ref=e242] [cursor=pointer]
+                - cell "1" [ref=e243]
+                - cell "Import" [ref=e244]:
+                  - generic [ref=e245]: Import
+                - cell [ref=e246]
+                - cell "0" [ref=e247]
+                - cell "IMAH9TEQL84W" [ref=e248]:
+                  - generic [ref=e249]: IMAH9TEQL84W
+                - cell "Draft" [ref=e250]:
+                  - generic [ref=e252]: Draft
+                - cell [ref=e253]
+                - cell [ref=e254]
+                - cell "12/04/26 07:00:46 PM" [ref=e255]
+                - cell "Muhammad" [ref=e256]:
+                  - generic [ref=e257]: Muhammad
+                - cell "Muhammad" [ref=e258]:
+                  - generic [ref=e259]: Muhammad
+                - cell [ref=e260]
+                - cell [ref=e261]
+                - cell "CDS" [ref=e262]
+                - cell "0 GBP" [ref=e263]
+                - cell "0 GBP" [ref=e264]
+                - cell [ref=e265]
+                - cell [ref=e266]
+                - cell "-" [ref=e267]
+                - cell [ref=e268]
+                - cell [ref=e269]
+                - cell [ref=e270]
+                - cell [ref=e271]
+                - cell [ref=e272]
+                - cell [ref=e273]
+                - cell [ref=e274]
+                - cell [ref=e275]
+                - cell [ref=e276]
+                - cell "import-actions-icon" [ref=e277]:
+                  - button "import-actions-icon" [ref=e278] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e279]
+              - row "2 Import 0 IMLY0AKKZP06 Draft 11/04/26 07:50:20 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e280]:
+                - cell [ref=e281]:
+                  - checkbox [ref=e282] [cursor=pointer]
+                - cell "2" [ref=e283]
+                - cell "Import" [ref=e284]:
+                  - generic [ref=e285]: Import
+                - cell [ref=e286]
+                - cell "0" [ref=e287]
+                - cell "IMLY0AKKZP06" [ref=e288]:
+                  - generic [ref=e289]: IMLY0AKKZP06
+                - cell "Draft" [ref=e290]:
+                  - generic [ref=e292]: Draft
+                - cell [ref=e293]
+                - cell [ref=e294]
+                - cell "11/04/26 07:50:20 PM" [ref=e295]
+                - cell "Muhammad" [ref=e296]:
+                  - generic [ref=e297]: Muhammad
+                - cell "Muhammad" [ref=e298]:
+                  - generic [ref=e299]: Muhammad
+                - cell [ref=e300]
+                - cell [ref=e301]
+                - cell "CDS" [ref=e302]
+                - cell "0 GBP" [ref=e303]
+                - cell "0 GBP" [ref=e304]
+                - cell [ref=e305]
+                - cell [ref=e306]
+                - cell "-" [ref=e307]
+                - cell [ref=e308]
+                - cell [ref=e309]
+                - cell [ref=e310]
+                - cell [ref=e311]
+                - cell [ref=e312]
+                - cell [ref=e313]
+                - cell [ref=e314]
+                - cell [ref=e315]
+                - cell [ref=e316]
+                - cell "import-actions-icon" [ref=e317]:
+                  - button "import-actions-icon" [ref=e318] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e319]
+              - row "3 Import 0 IM6V1PP3UDHD Draft 10/04/26 10:09:26 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e320]:
+                - cell [ref=e321]:
+                  - checkbox [ref=e322] [cursor=pointer]
+                - cell "3" [ref=e323]
+                - cell "Import" [ref=e324]:
+                  - generic [ref=e325]: Import
+                - cell [ref=e326]
+                - cell "0" [ref=e327]
+                - cell "IM6V1PP3UDHD" [ref=e328]:
+                  - generic [ref=e329]: IM6V1PP3UDHD
+                - cell "Draft" [ref=e330]:
+                  - generic [ref=e332]: Draft
+                - cell [ref=e333]
+                - cell [ref=e334]
+                - cell "10/04/26 10:09:26 PM" [ref=e335]
+                - cell "Muhammad" [ref=e336]:
+                  - generic [ref=e337]: Muhammad
+                - cell "Muhammad" [ref=e338]:
+                  - generic [ref=e339]: Muhammad
+                - cell [ref=e340]
+                - cell [ref=e341]
+                - cell "CDS" [ref=e342]
+                - cell "0 GBP" [ref=e343]
+                - cell "0 GBP" [ref=e344]
+                - cell [ref=e345]
+                - cell [ref=e346]
+                - cell "-" [ref=e347]
+                - cell [ref=e348]
+                - cell [ref=e349]
+                - cell [ref=e350]
+                - cell [ref=e351]
+                - cell [ref=e352]
+                - cell [ref=e353]
+                - cell [ref=e354]
+                - cell [ref=e355]
+                - cell [ref=e356]
+                - cell "import-actions-icon" [ref=e357]:
+                  - button "import-actions-icon" [ref=e358] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e359]
+              - row "4 Import 0 IM5UN4Z5F6SD Draft 07/04/26 05:21:49 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e360]:
+                - cell [ref=e361]:
+                  - checkbox [ref=e362] [cursor=pointer]
+                - cell "4" [ref=e363]
+                - cell "Import" [ref=e364]:
+                  - generic [ref=e365]: Import
+                - cell [ref=e366]
+                - cell "0" [ref=e367]
+                - cell "IM5UN4Z5F6SD" [ref=e368]:
+                  - generic [ref=e369]: IM5UN4Z5F6SD
+                - cell "Draft" [ref=e370]:
+                  - generic [ref=e372]: Draft
+                - cell [ref=e373]
+                - cell [ref=e374]
+                - cell "07/04/26 05:21:49 PM" [ref=e375]
+                - cell "Muhammad" [ref=e376]:
+                  - generic [ref=e377]: Muhammad
+                - cell "Muhammad" [ref=e378]:
+                  - generic [ref=e379]: Muhammad
+                - cell [ref=e380]
+                - cell [ref=e381]
+                - cell "CDS" [ref=e382]
+                - cell "0 GBP" [ref=e383]
+                - cell "0 GBP" [ref=e384]
+                - cell [ref=e385]
+                - cell [ref=e386]
+                - cell "-" [ref=e387]
+                - cell [ref=e388]
+                - cell [ref=e389]
+                - cell [ref=e390]
+                - cell [ref=e391]
+                - cell [ref=e392]
+                - cell [ref=e393]
+                - cell [ref=e394]
+                - cell [ref=e395]
+                - cell [ref=e396]
+                - cell "import-actions-icon" [ref=e397]:
+                  - button "import-actions-icon" [ref=e398] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e399]
+              - row "5 Import 0 IMBCZF9U235U Draft 06/04/26 07:07:36 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e400]:
+                - cell [ref=e401]:
+                  - checkbox [ref=e402] [cursor=pointer]
+                - cell "5" [ref=e403]
+                - cell "Import" [ref=e404]:
+                  - generic [ref=e405]: Import
+                - cell [ref=e406]
+                - cell "0" [ref=e407]
+                - cell "IMBCZF9U235U" [ref=e408]:
+                  - generic [ref=e409]: IMBCZF9U235U
+                - cell "Draft" [ref=e410]:
+                  - generic [ref=e412]: Draft
+                - cell [ref=e413]
+                - cell [ref=e414]
+                - cell "06/04/26 07:07:36 PM" [ref=e415]
+                - cell "Muhammad" [ref=e416]:
+                  - generic [ref=e417]: Muhammad
+                - cell "Muhammad" [ref=e418]:
+                  - generic [ref=e419]: Muhammad
+                - cell [ref=e420]
+                - cell [ref=e421]
+                - cell "CDS" [ref=e422]
+                - cell "0 GBP" [ref=e423]
+                - cell "0 GBP" [ref=e424]
+                - cell [ref=e425]
+                - cell [ref=e426]
+                - cell "-" [ref=e427]
+                - cell [ref=e428]
+                - cell [ref=e429]
+                - cell [ref=e430]
+                - cell [ref=e431]
+                - cell [ref=e432]
+                - cell [ref=e433]
+                - cell [ref=e434]
+                - cell [ref=e435]
+                - cell [ref=e436]
+                - cell "import-actions-icon" [ref=e437]:
+                  - button "import-actions-icon" [ref=e438] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e439]
+              - row "6 Import 0 IMTGVRXCWDJR Draft 06/04/26 06:22:44 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e440]:
+                - cell [ref=e441]:
+                  - checkbox [ref=e442] [cursor=pointer]
+                - cell "6" [ref=e443]
+                - cell "Import" [ref=e444]:
+                  - generic [ref=e445]: Import
+                - cell [ref=e446]
+                - cell "0" [ref=e447]
+                - cell "IMTGVRXCWDJR" [ref=e448]:
+                  - generic [ref=e449]: IMTGVRXCWDJR
+                - cell "Draft" [ref=e450]:
+                  - generic [ref=e452]: Draft
+                - cell [ref=e453]
+                - cell [ref=e454]
+                - cell "06/04/26 06:22:44 PM" [ref=e455]
+                - cell "Muhammad" [ref=e456]:
+                  - generic [ref=e457]: Muhammad
+                - cell "Muhammad" [ref=e458]:
+                  - generic [ref=e459]: Muhammad
+                - cell [ref=e460]
+                - cell [ref=e461]
+                - cell "CDS" [ref=e462]
+                - cell "0 GBP" [ref=e463]
+                - cell "0 GBP" [ref=e464]
+                - cell [ref=e465]
+                - cell [ref=e466]
+                - cell "-" [ref=e467]
+                - cell [ref=e468]
+                - cell [ref=e469]
+                - cell [ref=e470]
+                - cell [ref=e471]
+                - cell [ref=e472]
+                - cell [ref=e473]
+                - cell [ref=e474]
+                - cell [ref=e475]
+                - cell [ref=e476]
+                - cell "import-actions-icon" [ref=e477]:
+                  - button "import-actions-icon" [ref=e478] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e479]
+              - row "7 Import 0 IMIV9JN3SAD0 Draft 06/04/26 06:06:54 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e480]:
+                - cell [ref=e481]:
+                  - checkbox [ref=e482] [cursor=pointer]
+                - cell "7" [ref=e483]
+                - cell "Import" [ref=e484]:
+                  - generic [ref=e485]: Import
+                - cell [ref=e486]
+                - cell "0" [ref=e487]
+                - cell "IMIV9JN3SAD0" [ref=e488]:
+                  - generic [ref=e489]: IMIV9JN3SAD0
+                - cell "Draft" [ref=e490]:
+                  - generic [ref=e492]: Draft
+                - cell [ref=e493]
+                - cell [ref=e494]
+                - cell "06/04/26 06:06:54 PM" [ref=e495]
+                - cell "Muhammad" [ref=e496]:
+                  - generic [ref=e497]: Muhammad
+                - cell "Muhammad" [ref=e498]:
+                  - generic [ref=e499]: Muhammad
+                - cell [ref=e500]
+                - cell [ref=e501]
+                - cell "CDS" [ref=e502]
+                - cell "0 GBP" [ref=e503]
+                - cell "0 GBP" [ref=e504]
+                - cell [ref=e505]
+                - cell [ref=e506]
+                - cell "-" [ref=e507]
+                - cell [ref=e508]
+                - cell [ref=e509]
+                - cell [ref=e510]
+                - cell [ref=e511]
+                - cell [ref=e512]
+                - cell [ref=e513]
+                - cell [ref=e514]
+                - cell [ref=e515]
+                - cell [ref=e516]
+                - cell "import-actions-icon" [ref=e517]:
+                  - button "import-actions-icon" [ref=e518] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e519]
+              - row "8 Import 0 IM1ZV0ZQEN8D Draft 06/04/26 02:05:30 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e520]:
+                - cell [ref=e521]:
+                  - checkbox [ref=e522] [cursor=pointer]
+                - cell "8" [ref=e523]
+                - cell "Import" [ref=e524]:
+                  - generic [ref=e525]: Import
+                - cell [ref=e526]
+                - cell "0" [ref=e527]
+                - cell "IM1ZV0ZQEN8D" [ref=e528]:
+                  - generic [ref=e529]: IM1ZV0ZQEN8D
+                - cell "Draft" [ref=e530]:
+                  - generic [ref=e532]: Draft
+                - cell [ref=e533]
+                - cell [ref=e534]
+                - cell "06/04/26 02:05:30 PM" [ref=e535]
+                - cell "Muhammad" [ref=e536]:
+                  - generic [ref=e537]: Muhammad
+                - cell "Muhammad" [ref=e538]:
+                  - generic [ref=e539]: Muhammad
+                - cell [ref=e540]
+                - cell [ref=e541]
+                - cell "CDS" [ref=e542]
+                - cell "0 GBP" [ref=e543]
+                - cell "0 GBP" [ref=e544]
+                - cell [ref=e545]
+                - cell [ref=e546]
+                - cell "-" [ref=e547]
+                - cell [ref=e548]
+                - cell [ref=e549]
+                - cell [ref=e550]
+                - cell [ref=e551]
+                - cell [ref=e552]
+                - cell [ref=e553]
+                - cell [ref=e554]
+                - cell [ref=e555]
+                - cell [ref=e556]
+                - cell "import-actions-icon" [ref=e557]:
+                  - button "import-actions-icon" [ref=e558] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e559]
+              - row "9 Import 0 IMJWV9FBT44E Draft 06/04/26 01:43:04 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e560]:
+                - cell [ref=e561]:
+                  - checkbox [ref=e562] [cursor=pointer]
+                - cell "9" [ref=e563]
+                - cell "Import" [ref=e564]:
+                  - generic [ref=e565]: Import
+                - cell [ref=e566]
+                - cell "0" [ref=e567]
+                - cell "IMJWV9FBT44E" [ref=e568]:
+                  - generic [ref=e569]: IMJWV9FBT44E
+                - cell "Draft" [ref=e570]:
+                  - generic [ref=e572]: Draft
+                - cell [ref=e573]
+                - cell [ref=e574]
+                - cell "06/04/26 01:43:04 PM" [ref=e575]
+                - cell "Muhammad" [ref=e576]:
+                  - generic [ref=e577]: Muhammad
+                - cell "Muhammad" [ref=e578]:
+                  - generic [ref=e579]: Muhammad
+                - cell [ref=e580]
+                - cell [ref=e581]
+                - cell "CDS" [ref=e582]
+                - cell "0 GBP" [ref=e583]
+                - cell "0 GBP" [ref=e584]
+                - cell [ref=e585]
+                - cell [ref=e586]
+                - cell "-" [ref=e587]
+                - cell [ref=e588]
+                - cell [ref=e589]
+                - cell [ref=e590]
+                - cell [ref=e591]
+                - cell [ref=e592]
+                - cell [ref=e593]
+                - cell [ref=e594]
+                - cell [ref=e595]
+                - cell [ref=e596]
+                - cell "import-actions-icon" [ref=e597]:
+                  - button "import-actions-icon" [ref=e598] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e599]
+              - row "10 Import 0 IM5C3APQE2SN Draft 06/04/26 01:10:46 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e600]:
+                - cell [ref=e601]:
+                  - checkbox [ref=e602] [cursor=pointer]
+                - cell "10" [ref=e603]
+                - cell "Import" [ref=e604]:
+                  - generic [ref=e605]: Import
+                - cell [ref=e606]
+                - cell "0" [ref=e607]
+                - cell "IM5C3APQE2SN" [ref=e608]:
+                  - generic [ref=e609]: IM5C3APQE2SN
+                - cell "Draft" [ref=e610]:
+                  - generic [ref=e612]: Draft
+                - cell [ref=e613]
+                - cell [ref=e614]
+                - cell "06/04/26 01:10:46 PM" [ref=e615]
+                - cell "Muhammad" [ref=e616]:
+                  - generic [ref=e617]: Muhammad
+                - cell "Muhammad" [ref=e618]:
+                  - generic [ref=e619]: Muhammad
+                - cell [ref=e620]
+                - cell [ref=e621]
+                - cell "CDS" [ref=e622]
+                - cell "0 GBP" [ref=e623]
+                - cell "0 GBP" [ref=e624]
+                - cell [ref=e625]
+                - cell [ref=e626]
+                - cell "-" [ref=e627]
+                - cell [ref=e628]
+                - cell [ref=e629]
+                - cell [ref=e630]
+                - cell [ref=e631]
+                - cell [ref=e632]
+                - cell [ref=e633]
+                - cell [ref=e634]
+                - cell [ref=e635]
+                - cell [ref=e636]
+                - cell "import-actions-icon" [ref=e637]:
+                  - button "import-actions-icon" [ref=e638] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e639]
+              - row "11 Import 0 IM9BE0VPCZC0 Draft 06/04/26 01:10:00 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e640]:
+                - cell [ref=e641]:
+                  - checkbox [ref=e642] [cursor=pointer]
+                - cell "11" [ref=e643]
+                - cell "Import" [ref=e644]:
+                  - generic [ref=e645]: Import
+                - cell [ref=e646]
+                - cell "0" [ref=e647]
+                - cell "IM9BE0VPCZC0" [ref=e648]:
+                  - generic [ref=e649]: IM9BE0VPCZC0
+                - cell "Draft" [ref=e650]:
+                  - generic [ref=e652]: Draft
+                - cell [ref=e653]
+                - cell [ref=e654]
+                - cell "06/04/26 01:10:00 PM" [ref=e655]
+                - cell "Muhammad" [ref=e656]:
+                  - generic [ref=e657]: Muhammad
+                - cell "Muhammad" [ref=e658]:
+                  - generic [ref=e659]: Muhammad
+                - cell [ref=e660]
+                - cell [ref=e661]
+                - cell "CDS" [ref=e662]
+                - cell "0 GBP" [ref=e663]
+                - cell "0 GBP" [ref=e664]
+                - cell [ref=e665]
+                - cell [ref=e666]
+                - cell "-" [ref=e667]
+                - cell [ref=e668]
+                - cell [ref=e669]
+                - cell [ref=e670]
+                - cell [ref=e671]
+                - cell [ref=e672]
+                - cell [ref=e673]
+                - cell [ref=e674]
+                - cell [ref=e675]
+                - cell [ref=e676]
+                - cell "import-actions-icon" [ref=e677]:
+                  - button "import-actions-icon" [ref=e678] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e679]
+              - row "12 Export 0 EX26JE1YIFI5 Draft 06/04/26 01:00:36 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e680]:
+                - cell [ref=e681]:
+                  - checkbox [ref=e682] [cursor=pointer]
+                - cell "12" [ref=e683]
+                - cell "Export" [ref=e684]:
+                  - generic [ref=e685]: Export
+                - cell [ref=e686]
+                - cell "0" [ref=e687]
+                - cell "EX26JE1YIFI5" [ref=e688]:
+                  - generic [ref=e689]: EX26JE1YIFI5
+                - cell "Draft" [ref=e690]:
+                  - generic [ref=e692]: Draft
+                - cell [ref=e693]
+                - cell [ref=e694]
+                - cell "06/04/26 01:00:36 PM" [ref=e695]
+                - cell "Muhammad" [ref=e696]:
+                  - generic [ref=e697]: Muhammad
+                - cell "Muhammad" [ref=e698]:
+                  - generic [ref=e699]: Muhammad
+                - cell [ref=e700]
+                - cell [ref=e701]
+                - cell "CDS" [ref=e702]
+                - cell "0 GBP" [ref=e703]
+                - cell "0 GBP" [ref=e704]
+                - cell [ref=e705]
+                - cell [ref=e706]
+                - cell "-" [ref=e707]
+                - cell [ref=e708]
+                - cell [ref=e709]
+                - cell [ref=e710]
+                - cell [ref=e711]
+                - cell [ref=e712]
+                - cell [ref=e713]
+                - cell [ref=e714]
+                - cell [ref=e715]
+                - cell [ref=e716]
+                - cell "import-actions-icon" [ref=e717]:
+                  - button "import-actions-icon" [ref=e718] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e719]
+              - row "13 Import 0 IMMPN4Q2R6CJ Draft 06/04/26 12:58:52 PM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e720]:
+                - cell [ref=e721]:
+                  - checkbox [ref=e722] [cursor=pointer]
+                - cell "13" [ref=e723]
+                - cell "Import" [ref=e724]:
+                  - generic [ref=e725]: Import
+                - cell [ref=e726]
+                - cell "0" [ref=e727]
+                - cell "IMMPN4Q2R6CJ" [ref=e728]:
+                  - generic [ref=e729]: IMMPN4Q2R6CJ
+                - cell "Draft" [ref=e730]:
+                  - generic [ref=e732]: Draft
+                - cell [ref=e733]
+                - cell [ref=e734]
+                - cell "06/04/26 12:58:52 PM" [ref=e735]
+                - cell "Muhammad" [ref=e736]:
+                  - generic [ref=e737]: Muhammad
+                - cell "Muhammad" [ref=e738]:
+                  - generic [ref=e739]: Muhammad
+                - cell [ref=e740]
+                - cell [ref=e741]
+                - cell "CDS" [ref=e742]
+                - cell "0 GBP" [ref=e743]
+                - cell "0 GBP" [ref=e744]
+                - cell [ref=e745]
+                - cell [ref=e746]
+                - cell "-" [ref=e747]
+                - cell [ref=e748]
+                - cell [ref=e749]
+                - cell [ref=e750]
+                - cell [ref=e751]
+                - cell [ref=e752]
+                - cell [ref=e753]
+                - cell [ref=e754]
+                - cell [ref=e755]
+                - cell [ref=e756]
+                - cell "import-actions-icon" [ref=e757]:
+                  - button "import-actions-icon" [ref=e758] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e759]
+              - row "14 Export 0 EXG78CXMKAIF Draft 06/04/26 11:12:25 AM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e760]:
+                - cell [ref=e761]:
+                  - checkbox [ref=e762] [cursor=pointer]
+                - cell "14" [ref=e763]
+                - cell "Export" [ref=e764]:
+                  - generic [ref=e765]: Export
+                - cell [ref=e766]
+                - cell "0" [ref=e767]
+                - cell "EXG78CXMKAIF" [ref=e768]:
+                  - generic [ref=e769]: EXG78CXMKAIF
+                - cell "Draft" [ref=e770]:
+                  - generic [ref=e772]: Draft
+                - cell [ref=e773]
+                - cell [ref=e774]
+                - cell "06/04/26 11:12:25 AM" [ref=e775]
+                - cell "Muhammad" [ref=e776]:
+                  - generic [ref=e777]: Muhammad
+                - cell "Muhammad" [ref=e778]:
+                  - generic [ref=e779]: Muhammad
+                - cell [ref=e780]
+                - cell [ref=e781]
+                - cell "CDS" [ref=e782]
+                - cell "0 GBP" [ref=e783]
+                - cell "0 GBP" [ref=e784]
+                - cell [ref=e785]
+                - cell [ref=e786]
+                - cell "-" [ref=e787]
+                - cell [ref=e788]
+                - cell [ref=e789]
+                - cell [ref=e790]
+                - cell [ref=e791]
+                - cell [ref=e792]
+                - cell [ref=e793]
+                - cell [ref=e794]
+                - cell [ref=e795]
+                - cell [ref=e796]
+                - cell "import-actions-icon" [ref=e797]:
+                  - button "import-actions-icon" [ref=e798] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e799]
+              - row "15 Import 0 IMLTS7K3HBZK Draft 06/04/26 10:49:25 AM Muhammad Muhammad CDS 0 GBP 0 GBP - import-actions-icon" [ref=e800]:
+                - cell [ref=e801]:
+                  - checkbox [ref=e802] [cursor=pointer]
+                - cell "15" [ref=e803]
+                - cell "Import" [ref=e804]:
+                  - generic [ref=e805]: Import
+                - cell [ref=e806]
+                - cell "0" [ref=e807]
+                - cell "IMLTS7K3HBZK" [ref=e808]:
+                  - generic [ref=e809]: IMLTS7K3HBZK
+                - cell "Draft" [ref=e810]:
+                  - generic [ref=e812]: Draft
+                - cell [ref=e813]
+                - cell [ref=e814]
+                - cell "06/04/26 10:49:25 AM" [ref=e815]
+                - cell "Muhammad" [ref=e816]:
+                  - generic [ref=e817]: Muhammad
+                - cell "Muhammad" [ref=e818]:
+                  - generic [ref=e819]: Muhammad
+                - cell [ref=e820]
+                - cell [ref=e821]
+                - cell "CDS" [ref=e822]
+                - cell "0 GBP" [ref=e823]
+                - cell "0 GBP" [ref=e824]
+                - cell [ref=e825]
+                - cell [ref=e826]
+                - cell "-" [ref=e827]
+                - cell [ref=e828]
+                - cell [ref=e829]
+                - cell [ref=e830]
+                - cell [ref=e831]
+                - cell [ref=e832]
+                - cell [ref=e833]
+                - cell [ref=e834]
+                - cell [ref=e835]
+                - cell [ref=e836]
+                - cell "import-actions-icon" [ref=e837]:
+                  - button "import-actions-icon" [ref=e838] [cursor=pointer]:
+                    - img "import-actions-icon" [ref=e839]
+          - generic [ref=e841]:
+            - list [ref=e842]:
+              - listitem [ref=e843]:
+                - link "Previous" [ref=e844] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - img [ref=e846]
+              - listitem [ref=e850]:
+                - link "1" [ref=e851] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem [ref=e852]:
+                - link "2" [ref=e853] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem [ref=e854]:
+                - link "..." [ref=e855] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem [ref=e856]:
+                - link "95" [ref=e857] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem [ref=e858]:
+                - link "Next" [ref=e859] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - img [ref=e861]
+              - listitem [ref=e864]:
+                - link "Next" [ref=e865] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - img [ref=e867]
+            - generic [ref=e871]: show
+            - combobox [ref=e872]:
+              - option "15" [selected]
+              - option "50"
+              - option "100"
+            - generic [ref=e873]: entries
+      - generic [ref=e876]:
+        - table [ref=e877]:
+          - rowgroup [ref=e878]:
+            - row "1 [1 ] Declaration [1/1] | [1/2] MRN:" [ref=e879]:
+              - cell "1 [1 ] Declaration [1/1] | [1/2] MRN:" [ref=e880]:
+                - table [ref=e881]:
+                  - rowgroup [ref=e882]:
+                    - row "1 [1 ] Declaration [1/1] | [1/2] MRN:" [ref=e883]:
+                      - cell "1" [ref=e884]:
+                        - table [ref=e885]:
+                          - rowgroup [ref=e886]:
+                            - row "1" [ref=e887]:
+                              - cell "1" [ref=e888]:
+                                - strong [ref=e889]: "1"
+                              - cell [ref=e890]
+                      - cell "[1 ] Declaration [1/1] | [1/2] MRN:" [ref=e892]:
+                        - table [ref=e893]:
+                          - rowgroup [ref=e894]:
+                            - row "[1 ] Declaration [1/1] | [1/2] MRN:" [ref=e895]:
+                              - cell "[1 ] Declaration [1/1] | [1/2]" [ref=e896]:
+                                - table [ref=e897]:
+                                  - rowgroup [ref=e898]:
+                                    - row [ref=e899]:
+                                      - cell [ref=e900]
+                                    - row "[1 ] Declaration [1/1] | [1/2]" [ref=e901]:
+                                      - cell "[1 ] Declaration [1/1] | [1/2]" [ref=e902]
+                                      - cell [ref=e903]
+                                      - cell [ref=e904]
+                              - cell "MRN:" [ref=e905]:
+                                - generic [ref=e906]: "MRN:"
+                                - strong
+            - row "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10] [7 ] Reference [2/4]" [ref=e907]:
+              - cell "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10] [7 ] Reference [2/4]" [ref=e908]:
+                - table [ref=e909]:
+                  - rowgroup [ref=e910]:
+                    - row "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10] [7 ] Reference [2/4]" [ref=e911]:
+                      - cell "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10]" [ref=e912]:
+                        - table [ref=e913]:
+                          - rowgroup [ref=e914]:
+                            - row "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10]" [ref=e915]:
+                              - cell "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10]" [ref=e916]:
+                                - table [ref=e917]:
+                                  - rowgroup [ref=e918]:
+                                    - row "[3 ] Forms [1/4] 2 [5 ] Items [1/9] [6 ] Total packages [6/10]" [ref=e919]:
+                                      - cell "[3 ] Forms [1/4]" [ref=e920]: "[3 ] Forms [1/4]"
+                                      - cell "2" [ref=e922]
+                                      - cell "[5 ] Items [1/9]" [ref=e923]
+                                      - cell "[6 ] Total packages [6/10]" [ref=e924]
+                      - cell "[7 ] Reference [2/4]" [ref=e925]:
+                        - table [ref=e926]:
+                          - rowgroup [ref=e927]:
+                            - row "[7 ] Reference [2/4]" [ref=e928]:
+                              - cell "[7 ] Reference [2/4]" [ref=e929]:
+                                - table [ref=e930]:
+                                  - rowgroup [ref=e931]:
+                                    - row "[7 ] Reference [2/4]" [ref=e932]:
+                                      - cell "[7 ] Reference [2/4]" [ref=e933]: "[7 ] Reference [2/4]"
+            - row "[2 ] Exporter [3/1] No [3/2] , , , [2 ] Seller [3/24] No [3/25] , , ," [ref=e935]:
+              - cell "[2 ] Exporter [3/1] No [3/2] , , , [2 ] Seller [3/24] No [3/25] , , ," [ref=e936]:
+                - table [ref=e937]:
+                  - rowgroup [ref=e938]:
+                    - row "[2 ] Exporter [3/1] No [3/2] , , , [2 ] Seller [3/24] No [3/25] , , ," [ref=e939]:
+                      - cell "[2 ] Exporter [3/1] No [3/2] , , ," [ref=e940]:
+                        - table [ref=e941]:
+                          - rowgroup [ref=e942]:
+                            - row "[2 ] Exporter [3/1] No [3/2]" [ref=e943]:
+                              - cell "[2 ] Exporter [3/1] No [3/2]" [ref=e944]:
+                                - table [ref=e945]:
+                                  - rowgroup [ref=e946]:
+                                    - row "[2 ] Exporter [3/1] No [3/2]" [ref=e947]:
+                                      - cell "[2 ] Exporter [3/1]" [ref=e948]
+                                      - cell "No [3/2]" [ref=e949]
+                            - row ", , ," [ref=e950]:
+                              - cell ", , ," [ref=e951]:
+                                - table [ref=e952]:
+                                  - rowgroup [ref=e953]:
+                                    - row [ref=e954]:
+                                      - cell [ref=e955]
+                                    - row ", , ," [ref=e956]:
+                                      - cell ", , ," [ref=e957]
+                      - cell "[2 ] Seller [3/24] No [3/25] , , ," [ref=e958]:
+                        - table [ref=e959]:
+                          - rowgroup [ref=e960]:
+                            - row "[2 ] Seller [3/24] No [3/25]" [ref=e961]:
+                              - cell "[2 ] Seller [3/24] No [3/25]" [ref=e962]:
+                                - table [ref=e963]:
+                                  - rowgroup [ref=e964]:
+                                    - row "[2 ] Seller [3/24] No [3/25]" [ref=e965]:
+                                      - cell "[2 ] Seller [3/24]" [ref=e966]
+                                      - cell "No [3/25]" [ref=e967]
+                            - row ", , ," [ref=e968]:
+                              - cell ", , ," [ref=e969]:
+                                - table [ref=e970]:
+                                  - rowgroup [ref=e971]:
+                                    - row [ref=e972]:
+                                      - cell [ref=e973]
+                                    - row ", , ," [ref=e974]:
+                                      - cell ", , ," [ref=e975]
+            - row "[8 ] Importer [3/15] No [3/16] , , , [8 ] Buyer [3/26] No [3/27] , , ," [ref=e976]:
+              - cell "[8 ] Importer [3/15] No [3/16] , , , [8 ] Buyer [3/26] No [3/27] , , ," [ref=e977]:
+                - table [ref=e978]:
+                  - rowgroup [ref=e979]:
+                    - row "[8 ] Importer [3/15] No [3/16] , , , [8 ] Buyer [3/26] No [3/27] , , ," [ref=e980]:
+                      - cell "[8 ] Importer [3/15] No [3/16] , , ," [ref=e981]:
+                        - table [ref=e982]:
+                          - rowgroup [ref=e983]:
+                            - row "[8 ] Importer [3/15] No [3/16]" [ref=e984]:
+                              - cell "[8 ] Importer [3/15] No [3/16]" [ref=e985]:
+                                - table [ref=e986]:
+                                  - rowgroup [ref=e987]:
+                                    - row "[8 ] Importer [3/15] No [3/16]" [ref=e988]:
+                                      - cell "[8 ] Importer [3/15]" [ref=e989]
+                                      - cell "No [3/16]" [ref=e990]
+                            - row ", , ," [ref=e991]:
+                              - cell ", , ," [ref=e992]:
+                                - table [ref=e993]:
+                                  - rowgroup [ref=e994]:
+                                    - row [ref=e995]:
+                                      - cell [ref=e996]
+                                    - row ", , ," [ref=e997]:
+                                      - cell ", , ," [ref=e998]
+                      - cell "[8 ] Buyer [3/26] No [3/27] , , ," [ref=e999]:
+                        - table [ref=e1000]:
+                          - rowgroup [ref=e1001]:
+                            - row "[8 ] Buyer [3/26] No [3/27]" [ref=e1002]:
+                              - cell "[8 ] Buyer [3/26] No [3/27]" [ref=e1003]:
+                                - table [ref=e1004]:
+                                  - rowgroup [ref=e1005]:
+                                    - row "[8 ] Buyer [3/26] No [3/27]" [ref=e1006]:
+                                      - cell "[8 ] Buyer [3/26]" [ref=e1007]
+                                      - cell "No [3/27]" [ref=e1008]
+                            - row ", , ," [ref=e1009]:
+                              - cell ", , ," [ref=e1010]:
+                                - table [ref=e1011]:
+                                  - rowgroup [ref=e1012]:
+                                    - row [ref=e1013]:
+                                      - cell [ref=e1014]
+                                    - row ", , ," [ref=e1015]:
+                                      - cell ", , ," [ref=e1016]
+            - row "[14] Declarant [3/17] No [3/18] , , , [14] Representative [3/19] No [3/20] , , ," [ref=e1017]:
+              - cell "[14] Declarant [3/17] No [3/18] , , , [14] Representative [3/19] No [3/20] , , ," [ref=e1018]:
+                - table [ref=e1019]:
+                  - rowgroup [ref=e1020]:
+                    - row "[14] Declarant [3/17] No [3/18] , , , [14] Representative [3/19] No [3/20] , , ," [ref=e1021]:
+                      - cell "[14] Declarant [3/17] No [3/18] , , ," [ref=e1022]:
+                        - table [ref=e1023]:
+                          - rowgroup [ref=e1024]:
+                            - row "[14] Declarant [3/17] No [3/18]" [ref=e1025]:
+                              - cell "[14] Declarant [3/17] No [3/18]" [ref=e1026]:
+                                - table [ref=e1027]:
+                                  - rowgroup [ref=e1028]:
+                                    - row "[14] Declarant [3/17] No [3/18]" [ref=e1029]:
+                                      - cell "[14] Declarant [3/17]" [ref=e1030]
+                                      - cell "No [3/18]" [ref=e1031]
+                            - row ", , ," [ref=e1032]:
+                              - cell ", , ," [ref=e1033]:
+                                - table [ref=e1034]:
+                                  - rowgroup [ref=e1035]:
+                                    - row [ref=e1036]:
+                                      - cell [ref=e1037]
+                                    - row ", , ," [ref=e1038]:
+                                      - cell ", , ," [ref=e1039]
+                      - cell "[14] Representative [3/19] No [3/20] , , ," [ref=e1040]:
+                        - table [ref=e1041]:
+                          - rowgroup [ref=e1042]:
+                            - row "[14] Representative [3/19] No [3/20]" [ref=e1043]:
+                              - cell "[14] Representative [3/19] No [3/20]" [ref=e1044]:
+                                - table [ref=e1045]:
+                                  - rowgroup [ref=e1046]:
+                                    - row "[14] Representative [3/19] No [3/20]" [ref=e1047]:
+                                      - cell "[14] Representative [3/19]" [ref=e1048]
+                                      - cell "No [3/20]" [ref=e1049]
+                            - row ", , ," [ref=e1050]:
+                              - cell ", , ," [ref=e1051]:
+                                - table [ref=e1052]:
+                                  - rowgroup [ref=e1053]:
+                                    - row [ref=e1054]:
+                                      - cell [ref=e1055]
+                                    - row ", , ," [ref=e1056]:
+                                      - cell ", , ," [ref=e1057]
+            - row "[15a] Dispatch country [5/14] [17a] Destination country [5/8 ] Additional Information-" [ref=e1058]:
+              - cell "[15a] Dispatch country [5/14] [17a] Destination country [5/8 ] Additional Information-" [ref=e1059]:
+                - table [ref=e1060]:
+                  - rowgroup [ref=e1061]:
+                    - row "[15a] Dispatch country [5/14] [17a] Destination country [5/8 ] Additional Information-" [ref=e1062]:
+                      - cell "[15a] Dispatch country [5/14] [17a] Destination country [5/8 ]" [ref=e1063]:
+                        - table [ref=e1064]:
+                          - rowgroup [ref=e1065]:
+                            - row "[15a] Dispatch country [5/14] [17a] Destination country [5/8 ]" [ref=e1066]:
+                              - cell "[15a] Dispatch country [5/14]" [ref=e1067]
+                              - cell "[17a] Destination country [5/8 ]" [ref=e1068]
+                      - cell "Additional Information-" [ref=e1069]:
+                        - table [ref=e1070]:
+                          - rowgroup [ref=e1071]:
+                            - row "Additional Information-" [ref=e1072]:
+                              - cell "Additional Information-" [ref=e1073]
+            - row "[18] Arrival transport [7/9] [19] Ctr [7/2] [20]termDeliverys [4/ 1]" [ref=e1074]:
+              - cell "[18] Arrival transport [7/9] [19] Ctr [7/2] [20]termDeliverys [4/ 1]" [ref=e1075]:
+                - table [ref=e1076]:
+                  - rowgroup [ref=e1077]:
+                    - row "[18] Arrival transport [7/9] [19] Ctr [7/2] [20]termDeliverys [4/ 1]" [ref=e1078]:
+                      - cell "[18] Arrival transport [7/9] [19] Ctr [7/2]" [ref=e1079]:
+                        - table [ref=e1080]:
+                          - rowgroup [ref=e1081]:
+                            - row "[18] Arrival transport [7/9] [19] Ctr [7/2]" [ref=e1082]:
+                              - cell "[18] Arrival transport [7/9]" [ref=e1083]: "[18] Arrival transport [7/9]"
+                              - cell "[19] Ctr [7/2]" [ref=e1085]: "[19] Ctr [7/2]"
+                      - cell "[20]termDeliverys [4/ 1]" [ref=e1087]:
+                        - table [ref=e1088]:
+                          - rowgroup [ref=e1089]:
+                            - row "[20]termDeliverys [4/ 1]" [ref=e1090]:
+                              - cell "[20]termDeliverys [4/ 1]" [ref=e1091]
+            - row "[21] Border transport nationality [7/15] [14] Representative status [3/21] [22] Invoice total [4/ 10] [4/ 11]" [ref=e1092]:
+              - cell "[21] Border transport nationality [7/15] [14] Representative status [3/21] [22] Invoice total [4/ 10] [4/ 11]" [ref=e1093]:
+                - table [ref=e1094]:
+                  - rowgroup [ref=e1095]:
+                    - row "[21] Border transport nationality [7/15] [14] Representative status [3/21] [22] Invoice total [4/ 10] [4/ 11]" [ref=e1096]:
+                      - cell "[21] Border transport nationality [7/15] [14] Representative status [3/21]" [ref=e1097]:
+                        - table [ref=e1098]:
+                          - rowgroup [ref=e1099]:
+                            - row "[21] Border transport nationality [7/15] [14] Representative status [3/21]" [ref=e1100]:
+                              - row "[21] Border transport nationality [7/15] [14] Representative status [3/21]" [ref=e1101]:
+                                - cell "[21] Border transport nationality [7/15]" [ref=e1102]
+                                - cell "[14] Representative status [3/21]" [ref=e1103]
+                      - cell "[22] Invoice total [4/ 10] [4/ 11]" [ref=e1104]:
+                        - table [ref=e1105]:
+                          - rowgroup [ref=e1106]:
+                            - row "[22] Invoice total [4/ 10] [4/ 11]" [ref=e1107]:
+                              - cell "[22] Invoice total [4/ 10] [4/ 11]" [ref=e1108]
+            - row "25] Border transport mode [7/4 ] [26] Inland transport mode [7/5 ] [24] Nature of transaction [8/5]" [ref=e1109]:
+              - cell "25] Border transport mode [7/4 ] [26] Inland transport mode [7/5 ] [24] Nature of transaction [8/5]" [ref=e1110]:
+                - table [ref=e1111]:
+                  - rowgroup [ref=e1112]:
+                    - row "25] Border transport mode [7/4 ] [26] Inland transport mode [7/5 ] [24] Nature of transaction [8/5]" [ref=e1113]:
+                      - cell "25] Border transport mode [7/4 ] [26] Inland transport mode [7/5 ]" [ref=e1114]:
+                        - table [ref=e1115]:
+                          - rowgroup [ref=e1116]:
+                            - row "25] Border transport mode [7/4 ] [26] Inland transport mode [7/5 ]" [ref=e1117]:
+                              - cell "25] Border transport mode [7/4 ]" [ref=e1118]: 25] Border transport mode [7/4 ]
+                              - cell "[26] Inland transport mode [7/5 ]" [ref=e1120]
+                      - cell "[24] Nature of transaction [8/5]" [ref=e1121]:
+                        - table [ref=e1122]:
+                          - rowgroup [ref=e1123]:
+                            - row "[24] Nature of transaction [8/5]" [ref=e1124]:
+                              - cell "[24] Nature of transaction [8/5]" [ref=e1125]: "[24] Nature of transaction [8/5]"
+            - row "[30] [30] Location of goods [5/23] [35] Gross mass [6/5] [27] Place of loading [5/ 21]" [ref=e1127]:
+              - cell "[30] [30] Location of goods [5/23] [35] Gross mass [6/5] [27] Place of loading [5/ 21]" [ref=e1128]:
+                - table [ref=e1129]:
+                  - rowgroup [ref=e1130]:
+                    - row "[30] [30] Location of goods [5/23] [35] Gross mass [6/5] [27] Place of loading [5/ 21]" [ref=e1131]:
+                      - cell "[30] [30] Location of goods [5/23]" [ref=e1132]:
+                        - table [ref=e1133]:
+                          - rowgroup [ref=e1134]:
+                            - row "[30] [30] Location of goods [5/23]" [ref=e1135]:
+                              - cell "[30] [30] Location of goods [5/23]" [ref=e1136]: "[30] [30] Location of goods [5/23]"
+                      - cell "[35] Gross mass [6/5] [27] Place of loading [5/ 21]" [ref=e1138]:
+                        - table [ref=e1139]:
+                          - rowgroup [ref=e1140]:
+                            - row "[35] Gross mass [6/5] [27] Place of loading [5/ 21]" [ref=e1141]:
+                              - cell "[35] Gross mass [6/5]" [ref=e1142]
+                              - cell "[27] Place of loading [5/ 21]" [ref=e1143]: "[27] Place of loading [5/ 21]"
+            - row "[31] Container numbers [7/10] [40] Summary declaration/Previous documents [2/1] [45] Additions and deductions [4/9]" [ref=e1145]:
+              - cell "[31] Container numbers [7/10] [40] Summary declaration/Previous documents [2/1] [45] Additions and deductions [4/9]" [ref=e1146]:
+                - table [ref=e1147]:
+                  - rowgroup [ref=e1148]:
+                    - row "[31] Container numbers [7/10] [40] Summary declaration/Previous documents [2/1] [45] Additions and deductions [4/9]" [ref=e1149]:
+                      - cell "[31] Container numbers [7/10] [40] Summary declaration/Previous documents [2/1] [45] Additions and deductions [4/9]" [ref=e1150]:
+                        - table [ref=e1151]:
+                          - rowgroup [ref=e1152]:
+                            - row "[31] Container numbers [7/10] [40] Summary declaration/Previous documents [2/1] [45] Additions and deductions [4/9]" [ref=e1153]:
+                              - cell "[31] Container numbers [7/10]" [ref=e1154]:
+                                - table [ref=e1155]:
+                                  - rowgroup [ref=e1156]:
+                                    - row "[31] Container numbers [7/10]" [ref=e1157]:
+                                      - cell "[31] Container numbers [7/10]" [ref=e1158]
+                                    - row:
+                                      - cell:
+                                        - table:
+                                          - rowgroup:
+                                            - row:
+                                              - cell
+                              - cell "[40] Summary declaration/Previous documents [2/1]" [ref=e1159]:
+                                - table [ref=e1160]:
+                                  - rowgroup [ref=e1161]:
+                                    - row "[40] Summary declaration/Previous documents [2/1]" [ref=e1162]:
+                                      - cell "[40] Summary declaration/Previous documents [2/1]" [ref=e1163]
+                                    - row [ref=e1164]:
+                                      - cell [ref=e1165]:
+                                        - table [ref=e1166]:
+                                          - rowgroup [ref=e1167]:
+                                            - row [ref=e1168]:
+                                              - cell [ref=e1169]
+                              - cell "[45] Additions and deductions [4/9]" [ref=e1170]:
+                                - table [ref=e1171]:
+                                  - rowgroup [ref=e1172]:
+                                    - row "[45] Additions and deductions [4/9]" [ref=e1173]:
+                                      - cell "[45] Additions and deductions [4/9]" [ref=e1174]
+                                    - row [ref=e1175]:
+                                      - cell [ref=e1176]:
+                                        - table [ref=e1177]:
+                                          - rowgroup [ref=e1178]:
+                                            - row [ref=e1179]:
+                                              - cell [ref=e1180]:
+                                                - table [ref=e1181]:
+                                                  - rowgroup [ref=e1182]
+            - row "[44] Authorisation Holders [3 /39] [44] Additional Fiscal References [3/40] [44] Additional Supply Chain Actors [3/37]" [ref=e1183]:
+              - cell "[44] Authorisation Holders [3 /39] [44] Additional Fiscal References [3/40] [44] Additional Supply Chain Actors [3/37]" [ref=e1184]:
+                - table [ref=e1185]:
+                  - rowgroup [ref=e1186]:
+                    - row "[44] Authorisation Holders [3 /39] [44] Additional Fiscal References [3/40] [44] Additional Supply Chain Actors [3/37]" [ref=e1187]:
+                      - cell "[44] Authorisation Holders [3 /39] [44] Additional Fiscal References [3/40] [44] Additional Supply Chain Actors [3/37]" [ref=e1188]:
+                        - table [ref=e1189]:
+                          - rowgroup [ref=e1190]:
+                            - row "[44] Authorisation Holders [3 /39] [44] Additional Fiscal References [3/40] [44] Additional Supply Chain Actors [3/37]" [ref=e1191]:
+                              - cell "[44] Authorisation Holders [3 /39]" [ref=e1192]:
+                                - table [ref=e1193]:
+                                  - rowgroup [ref=e1194]:
+                                    - row "[44] Authorisation Holders [3 /39]" [ref=e1195]:
+                                      - cell "[44] Authorisation Holders [3 /39]" [ref=e1196]
+                                    - row [ref=e1197]:
+                                      - cell [ref=e1198]:
+                                        - table [ref=e1199]:
+                                          - rowgroup [ref=e1200]:
+                                            - row [ref=e1201]:
+                                              - cell [ref=e1202]:
+                                                - table [ref=e1203]:
+                                                  - rowgroup [ref=e1204]
+                              - cell "[44] Additional Fiscal References [3/40]" [ref=e1205]:
+                                - table [ref=e1206]:
+                                  - rowgroup [ref=e1207]:
+                                    - row "[44] Additional Fiscal References [3/40]" [ref=e1208]:
+                                      - cell "[44] Additional Fiscal References [3/40]" [ref=e1209]
+                                    - row [ref=e1210]:
+                                      - cell [ref=e1211]:
+                                        - table [ref=e1212]:
+                                          - rowgroup [ref=e1213]:
+                                            - row [ref=e1214]:
+                                              - cell [ref=e1215]:
+                                                - table [ref=e1216]:
+                                                  - rowgroup [ref=e1217]
+                              - cell "[44] Additional Supply Chain Actors [3/37]" [ref=e1218]:
+                                - table [ref=e1219]:
+                                  - rowgroup [ref=e1220]:
+                                    - row "[44] Additional Supply Chain Actors [3/37]" [ref=e1221]:
+                                      - cell "[44] Additional Supply Chain Actors [3/37]" [ref=e1222]
+                                    - row [ref=e1223]:
+                                      - cell [ref=e1224]:
+                                        - table [ref=e1225]:
+                                          - rowgroup [ref=e1226]:
+                                            - row [ref=e1227]:
+                                              - cell [ref=e1228]:
+                                                - table [ref=e1229]:
+                                                  - rowgroup [ref=e1230]
+        - table [ref=e1231]:
+          - rowgroup [ref=e1232]:
+            - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1233]:
+              - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1234]:
+                - table [ref=e1235]:
+                  - rowgroup [ref=e1236]:
+                    - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1237]:
+                      - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1238]:
+                        - table [ref=e1239]:
+                          - rowgroup [ref=e1240]:
+                            - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1241]:
+                              - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1242]:
+                                - table [ref=e1243]:
+                                  - rowgroup [ref=e1244]:
+                                    - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1245]:
+                                      - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1246]:
+                                        - table [ref=e1247]:
+                                          - rowgroup [ref=e1248]:
+                                            - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1249]:
+                                              - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1250]:
+                                                - table [ref=e1251]:
+                                                  - rowgroup [ref=e1252]:
+                                                    - row "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1253]:
+                                                      - cell "Acceptance date/time Declaration status Draft Status date/time Bank ID Bank Reference Payment Reference" [ref=e1254]:
+                                                        - generic [ref=e1256]: Acceptance date/time
+                                                        - generic [ref=e1257]:
+                                                          - generic [ref=e1258]: Declaration status
+                                                          - generic [ref=e1259]: Draft
+                                                        - generic [ref=e1261]: Status date/time
+                                                        - generic [ref=e1263]: Bank ID
+                                                        - generic [ref=e1265]: Bank Reference
+                                                        - generic [ref=e1267]: Payment Reference
+                              - cell "Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1268]:
+                                - table [ref=e1269]:
+                                  - rowgroup [ref=e1270]:
+                                    - row "Tax Type Amount Assessed Amount Payable Total 0 0" [ref=e1271]:
+                                      - generic [ref=e1272]:
+                                        - generic [ref=e1273]: Tax Type
+                                        - generic [ref=e1274]: Amount Assessed
+                                        - generic [ref=e1275]: Amount Payable
+                                      - separator [ref=e1276]
+                                      - generic [ref=e1277]:
+                                        - generic [ref=e1278]: Total
+                                        - generic [ref=e1279]: "0"
+                                        - generic [ref=e1280]: "0"
+            - row "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3] LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1281]:
+              - cell "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3] LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1282]:
+                - table [ref=e1283]:
+                  - rowgroup [ref=e1284]:
+                    - row "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3] LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1285]:
+                      - cell "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3] LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1286]:
+                        - table [ref=e1287]:
+                          - rowgroup [ref=e1288]:
+                            - row "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3] LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1289]:
+                              - cell "[44] Office of presentation [5/26] [44] Supervising office [5/27] [52] Guarantee [8/2]-[8 /3]" [ref=e1290]:
+                                - table [ref=e1291]:
+                                  - rowgroup [ref=e1292]:
+                                    - row [ref=e1293]:
+                                      - cell [ref=e1294]
+                                    - row "[44] Office of presentation [5/26] [44] Supervising office [5/27]" [ref=e1295]:
+                                      - cell "[44] Office of presentation [5/26]" [ref=e1296]: "[44] Office of presentation [5/26]"
+                                      - cell "[44] Supervising office [5/27]" [ref=e1298]: "[44] Supervising office [5/27]"
+                                    - row "[52] Guarantee [8/2]-[8 /3]" [ref=e1300]:
+                                      - cell "[52] Guarantee [8/2]-[8 /3]" [ref=e1301]
+                                    - row:
+                                      - cell:
+                                        - table:
+                                          - rowgroup:
+                                            - row:
+                                              - cell:
+                                                - table:
+                                                  - rowgroup:
+                                                    - row:
+                                                      - cell
+                              - cell "LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1302]:
+                                - table [ref=e1303]:
+                                  - rowgroup [ref=e1304]:
+                                    - row "LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1305]:
+                                      - cell "LRN [2/5] [48] Deferred payment [2/6] [49] Identification of warehouse [2/7] - [54] Place and date Signature and name of declarant/representative [1/8]" [ref=e1306]:
+                                        - table [ref=e1307]:
+                                          - rowgroup [ref=e1308]:
+                                            - row "LRN [2/5]" [ref=e1309]:
+                                              - cell "LRN [2/5]" [ref=e1310]: LRN [2/5]
+                                            - row "[48] Deferred payment [2/6]" [ref=e1312]:
+                                              - cell "[48] Deferred payment [2/6]" [ref=e1313]
+                                            - row "[49] Identification of warehouse [2/7] -" [ref=e1314]:
+                                              - cell "[49] Identification of warehouse [2/7] -" [ref=e1315]
+                                            - row "[54] Place and date" [ref=e1316]:
+                                              - cell "[54] Place and date" [ref=e1317]
+                                            - row "Signature and name of declarant/representative [1/8]" [ref=e1318]:
+                                              - cell "Signature and name of declarant/representative [1/8]" [ref=e1319]
+                                            - row [ref=e1320]:
+                                              - cell [ref=e1321]
+        - 'row "Generated by: iCustoms" [ref=e1322]':
+          - 'cell "Generated by: iCustoms" [ref=e1323]':
+            - table [ref=e1324]:
+              - rowgroup [ref=e1325]:
+                - 'row "Generated by: iCustoms" [ref=e1326]':
+                  - 'cell "Generated by: iCustoms" [ref=e1327]'
+                  - cell

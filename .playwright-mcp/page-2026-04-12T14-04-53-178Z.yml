@@ -1,0 +1,19 @@
+- generic [ref=e6]:
+  - link "log-in-logo" [ref=e9] [cursor=pointer]:
+    - /url: /
+    - img "log-in-logo" [ref=e10]
+  - generic [ref=e17]:
+    - generic [ref=e20]:
+      - generic [ref=e22]: 
+      - textbox "Email" [ref=e23]
+    - generic [ref=e25]:
+      - generic [ref=e27]: 
+      - textbox "Password" [ref=e28]
+      - generic [ref=e31]: 
+    - generic [ref=e33]:
+      - checkbox "Remember me Forgot password?" [ref=e34]
+      - generic [ref=e35]:
+        - generic [ref=e36]: Remember me
+        - link "Forgot password?" [ref=e37] [cursor=pointer]:
+          - /url: /ForgetPassword
+    - button "SIGN IN" [ref=e39] [cursor=pointer]

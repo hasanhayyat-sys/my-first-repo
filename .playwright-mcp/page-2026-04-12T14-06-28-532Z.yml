@@ -1,0 +1,64 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - link "logo-icon" [ref=e6] [cursor=pointer]:
+      - /url: /dashboard
+      - img "logo-icon" [ref=e7]
+    - generic [ref=e8]:
+      - img [ref=e10] [cursor=pointer]
+      - generic [ref=e12]:
+        - link "helpNormal" [ref=e13] [cursor=pointer]:
+          - /url: "https://customscloud.freshdesk.com/support/home  "
+          - img "helpNormal" [ref=e14]
+        - generic "Applications" [ref=e15] [cursor=pointer]:
+          - img [ref=e16]
+        - button "iWiz" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: iWiz
+        - link "M" [ref=e34] [cursor=pointer]:
+          - /url: /profile/52
+          - generic [ref=e36]: M
+        - link "Logout" [ref=e38] [cursor=pointer]:
+          - /url: javascript:;
+          - img [ref=e39]
+  - generic [ref=e44]:
+    - list [ref=e45]:
+      - listitem [ref=e46]:
+        - img "Bookmarks" [ref=e49] [cursor=pointer]
+      - listitem [ref=e51]:
+        - img "UK Filings" [ref=e54] [cursor=pointer]
+      - listitem [ref=e55]:
+        - img "EU Filings" [ref=e58] [cursor=pointer]
+      - listitem [ref=e59]:
+        - img "Automation" [ref=e62] [cursor=pointer]
+      - listitem [ref=e63]:
+        - img "GTM" [ref=e66] [cursor=pointer]
+      - listitem [ref=e67]:
+        - img "Reporting" [ref=e70] [cursor=pointer]
+      - listitem [ref=e71]:
+        - img "Configurations" [ref=e74] [cursor=pointer]
+    - button "Toggle sidebar" [ref=e75] [cursor=pointer]:
+      - img "Toggle sidebar" [ref=e76]
+  - generic [ref=e82]:
+    - heading "import Declaration" [level=2] [ref=e84]
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87] [cursor=pointer]:
+          - img "green-tick" [ref=e88]
+          - text: General
+        - generic [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]: "2"
+          - text: Items
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: 
+            - text: Data Elements
+          - generic [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: 
+            - text: Box Numbers
+        - generic [ref=e98]:
+          - button "Merge Template" [ref=e99] [cursor=pointer]
+          - button "Save & Close" [disabled] [ref=e100] [cursor=pointer]
+          - button "cancel" [ref=e101] [cursor=pointer]
+          - button [disabled] [ref=e102]:
+            - generic [ref=e103]: 0
