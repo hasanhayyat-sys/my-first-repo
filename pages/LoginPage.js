@@ -1,11 +1,13 @@
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class LoginPage {
+class LoginPage extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
         this.emailInput = page.locator('input.email');
         this.passwordInput = page.locator('input.password');
-        this.loginButton = page.locator('button.btn-blue-bg');
+        this.loginButton = page.getByRole('button', { name: /login|sign in/i }).first();
         this.invalidCredentialsMessage = page.getByText("Invalid email or password");
         this.successMessage = page.getByText("user login successfully");
         this.url = testData.urls.baseUrl;
@@ -16,11 +18,19 @@ class LoginPage {
     }
 
     async fillEmail(email) {
-        await this.emailInput.fill(email);
+        await this.fillWithFallback([
+            this.emailInput,
+            'input[type="email"]',
+            'input[name="email"]'
+        ], email);
     }
 
     async fillPassword(password) {
-        await this.passwordInput.fill(password);
+        await this.fillWithFallback([
+            this.passwordInput,
+            'input[type="password"]',
+            'input[name="password"]'
+        ], password);
     }
 
     async clickLoginButton() {

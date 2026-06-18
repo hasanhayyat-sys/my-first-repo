@@ -1,7 +1,9 @@
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class ImpDeclarationPage_General {
+class ImpDeclarationPage_General extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
         this.impDeclarationUrl = testData.urls.cdsImportDeclaration;
         
@@ -19,13 +21,13 @@ class ImpDeclarationPage_General {
         this.typeOfDeclaration_Dropdown_g = page.locator('[aria-controls="declaration_type-multiselect-options"]');
         this.badgeID_Dropdown_g = page.locator('[aria-controls="badge_id-multiselect-options"]');
         this.currencyCode_DeclarationDetails_Dropdown_g = page.locator('[aria-controls="invoice_amount_currency_code-multiselect-options"]');
-        this.importer_Dropdown_g = page.locator('[aria-controls="multiselect-options"]').first();
-        this.exporter_Dropdown_g = page.locator('[aria-controls="consignor_id-multiselect-options"]').first();
-        this.seller_Dropdown_g = page.locator('[aria-controls="seller_id-multiselect-options"]').first();
-        this.declarant_Dropdown_g = page.locator('[aria-controls="declarant_id-multiselect-options"]');
-        this.representative_Dropdown_g = page.locator('[aria-controls="representative-multiselect-options"]');
-        this.buyer_Dropdown_g = page.locator('[aria-controls="buyer_id-multiselect-options"]').first();
-        this.typeOfRepresentation_Dropdown_g = page.locator('[aria-controls="type_representation-multiselect-options"]');
+        this.importer_Dropdown_g = page.locator('[aria-controls="multiselect-options"]:visible').first();
+        this.exporter_Dropdown_g = page.locator('[aria-controls="consignor_id-multiselect-options"]:visible').first();
+        this.seller_Dropdown_g = page.locator('[aria-controls="seller_id-multiselect-options"]:visible').first();
+        this.declarant_Dropdown_g = page.locator('[aria-controls="declarant_id-multiselect-options"]:visible');
+        this.representative_Dropdown_g = page.locator('[aria-controls="representative-multiselect-options"]:visible');
+        this.buyer_Dropdown_g = page.locator('[aria-controls="buyer_id-multiselect-options"]:visible').first();
+        this.typeOfRepresentation_Dropdown_g = page.locator('[aria-controls="type_representation-multiselect-options"]:visible');
         this.authorisationCategory_Dropdown_g = page.locator('[aria-controls="authorisation_category_0-multiselect-options"]');
         this.roleCode_Dropdown_g = page.locator('[aria-controls="mrp_role_code_0-multiselect-options"]').first();
         this.exportCountry_Dropdown_g = page.locator('[aria-controls="export_country_id-multiselect-options"]').first();
@@ -43,9 +45,9 @@ class ImpDeclarationPage_General {
         this.currencyCode_AdditionDeduction_1_Dropdown_g = page.locator('[aria-controls="deduction_currency_1-multiselect-options"]');
         this.currencyCode_AdditionDeduction_2_Dropdown_g = page.locator('[aria-controls="deduction_currency_2-multiselect-options"]');
         this.supervisingOffice_Dropdown_g = page.locator('[aria-controls="supervising_office-multiselect-options"]');
-        this.customOfficeOfPresentation_Dropdown_g = page.locator('[aria-controls="multiselect-options"]').last();
-        this.warehouseTypes_Dropdown_g = page.locator('[aria-controls="warehouse_types-multiselect-options"]');
-        this.role_OtherDetails_Dropdown_g = page.locator('[aria-controls="domestic_duty_code_0-multiselect-options"]').first();
+        this.customOfficeOfPresentation_Dropdown_g = page.locator('[aria-controls="multiselect-options"]:visible').last();
+        this.warehouseTypes_Dropdown_g = page.locator('[aria-controls="warehouse_types-multiselect-options"]:visible');
+        this.role_OtherDetails_Dropdown_g = page.locator('[aria-controls="domestic_duty_code_0-multiselect-options"]:visible').first();
         this.currencyCode_FreightCharge_Dropdown_g = page.locator('[aria-controls="freight_charge_currency-multiselect-options"]');
         this.guaranteeType_Dropdown_g = page.locator('[aria-controls="code0-multiselect-options"]');
         this.currencyCode_Guarantee_Dropdown_g = page.locator('[aria-controls="currency_code[0]-multiselect-options"]');
@@ -75,8 +77,8 @@ class ImpDeclarationPage_General {
         this.arrivalTransportID_Input_g = page.locator('#arrival_identifier').first();
         this.loadingLocationID_Input_g = page.locator('#loading_location_id').first();
         // Name of Place - Dynamic field (TEXT initially, DROPDOWN after Type of Address selected)
-        this.nameOfThePlace_Text_g = page.locator('input.form-control[name="goods_location_place"][type="text"]').first();
-        this.nameOfThePlace_Dropdown_g = page.locator('[aria-controls="goods_location_place-multiselect-options"]');
+        this.nameOfThePlace_Text_g = page.locator('input.form-control[name="goods_location_place"][type="text"]:visible').first();
+        this.nameOfThePlace_Dropdown_g = page.locator('[aria-controls="goods_location_place-multiselect-options"]:visible');
         this.goodsLocationAdditionalIdentifier_Input_g = page.locator('#goods_location_id').first();
         this.gvmsAICodeValue_Input_g = page.locator('#statement_description').first();
         this.containerID_Input_g = page.locator('#transport_equipment_id_0').first();
@@ -106,7 +108,12 @@ class ImpDeclarationPage_General {
 
     // ==================== BUTTON ACTIONS ====================
     async clickImportDeclarationSaveAndClose() {
-        await this.importDeclaration_General_SaveAndClose_Btn_g.click();
+        await this.clickWithFallback([
+            this.importDeclaration_General_SaveAndClose_Btn_g,
+            'button:has-text("Save & Close")',
+            'button:has-text("Save and Close")',
+            'button:has-text("Save")'
+        ]);
     }
 
     // ==================== HELPER METHOD FOR MULTISELECT DROPDOWNS ====================
@@ -192,14 +199,16 @@ class ImpDeclarationPage_General {
         const isDropdown = await this.nameOfThePlace_Dropdown_g.isVisible().catch(() => false);
         
         if (isDropdown) {
-            // Field is now a multiselect dropdown - use dropdown interaction
             console.log('   → Name of Place detected as DROPDOWN');
             await this.selectFromMultiselectDropdown(this.nameOfThePlace_Dropdown_g, value);
         } else {
-            // Field is still a text input - use text input interaction
             console.log('   → Name of Place detected as TEXT INPUT');
-            await this.nameOfThePlace_Text_g.click();
-            await this.nameOfThePlace_Text_g.fill(value);
+            const inputLocator = await this.getVisibleLocator([
+                this.nameOfThePlace_Text_g,
+                'input.form-control[name="goods_location_place"][type="text"]:visible',
+            ]);
+            await inputLocator.click();
+            await inputLocator.fill(value);
             await this.page.waitForTimeout(500);
             
             // Try to select from autocomplete if it appears

@@ -1,21 +1,27 @@
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class DashboardPage {
+class DashboardPage extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
         this.dashboardItem = page.locator('.service-title:has-text("iCDS")');
         this.reportingImage = page.getByRole('img', { name: 'Reporting' });
         this.dashboardLink = page.getByRole('link', { name: 'Dashboard' });
         this.dashboardGrid = page.locator('.row.dashboard-grid');
         this.cdsDashboardTitle = page.getByText("CDS Dashboard");
-        this.importDeclaration = page.locator("div[class='topFixed col-12'] button:nth-child(1)");
+        this.importDeclaration = page.locator('button:has-text("Import Declaration"), div[class="topFixed col-12"] button:nth-child(1)');
         this.dashboardUrl = testData.urls.dashboard;
         this.cdsdashboard = testData.urls.cdsdashboard;
         this.cdsImportDeclaration = testData.urls.cdsImportDeclaration;
     }
 
     async clickImportDeclaration() {
-        await this.importDeclaration.click();
+        await this.clickWithFallback([
+            this.importDeclaration,
+            'button:has-text("Import Declaration")',
+            "div[class='topFixed col-12'] button:nth-child(1)"
+        ]);
     }
 
      async clickReportingImage() {

@@ -1,7 +1,9 @@
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class HomePage {
+class HomePage extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
         this.url = testData.urls.baseUrl;
     }

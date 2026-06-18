@@ -1,14 +1,20 @@
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class CDSDashboardPage {
+class CDSDashboardPage extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
-        this.importDeclarationButton = page.locator("div[class='topFixed col-12'] button:nth-child(1)");
+        this.importDeclarationButton = page.locator('button:has-text("Import Declaration"), div[class="topFixed col-12"] button:nth-child(1)');
         this.cdsDashboardUrl = testData.urls.cdsdashboard;
     }
 
     async clickImportDeclarationBtn() {
-        await this.importDeclarationButton.click();
+        await this.clickWithFallback([
+            'button:has-text("Import Declaration")',
+            'button:has-text("Import declaration")',
+            "div[class='topFixed col-12'] button:nth-child(1)"
+        ]);
     }
 
     async navigateToCDSDashboard() {

@@ -1,27 +1,58 @@
 name: Playwright Tests
+
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
+
+env:
+  # Login - Valid User
+  VALID_EMAIL: "hamza.sqa@icustoms.ai"
+  VALID_PASSWORD: "Pass123@"
+
+  # Login - Invalid User
+  INVALID_EMAIL: "hassan.hayat@icustoms.ai"
+  INVALID_PASSWORD: "123"
+
+  # URLs
+  BASE_URL: "https://app-qa.customsapp.dev"
+  DASHBOARD_URL: "https://app-qa.customsapp.dev/dashboard"
+  CDS_DASHBOARD_URL: "https://app-qa.customsapp.dev/import?tab=CCRCDS"
+  CDS_IMPORT_URL: "https://app-qa.customsapp.dev/cds/import"
+
+  # Page
+  PAGE_TITLE: "ICustoms"
+
 jobs:
   test:
-    timeout-minutes: 60
+    name: Run Playwright Tests
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
-      with:
-        node-version: lts/*
-    - name: Install dependencies
-      run: npm ci
-    - name: Install Playwright Browsers
-      run: npx playwright install --with-deps
-    - name: Run Playwright tests
-      run: npx playwright test
-    - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() }}
-      with:
-        name: playwright-report
-        path: playwright-report/
-        retention-days: 30
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        run: npx playwright test
+
+      - name: Upload test report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 14

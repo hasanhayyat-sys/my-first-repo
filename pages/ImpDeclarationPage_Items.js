@@ -1,8 +1,10 @@
 const { clearScreenDown } = require('node:readline');
+const BasePage = require('./BasePage');
 const testData = require('../config/testData');
 
-class ImpDeclarationPage_Items {
+class ImpDeclarationPage_Items extends BasePage {
     constructor(page) {
+        super(page);
         this.page = page;
         this.impDeclarationUrl = testData.urls.cdsImportDeclaration;
         
@@ -200,15 +202,11 @@ class ImpDeclarationPage_Items {
                 return;
             }
             
-            // Wait for tab to be clickable
-            await this.itemsTab_i.waitFor({ state: 'visible', timeout: 5000 });
-            await this.itemsTab_i.waitFor({ state: 'attached', timeout: 5000 });
-            
-            // Scroll into view if needed
-            await this.itemsTab_i.scrollIntoViewIfNeeded().catch(() => {});
-            
-            // Click with retry logic
-            await this.itemsTab_i.click({ timeout: 5000 });
+            await this.clickWithFallback([
+                this.itemsTab_i,
+                '[role="tab"]:has-text("Items")',
+                '[data-testid="items-tab"], button:has-text("Items")'
+            ], { timeout: 5000 });
             
             // Wait for first field to be visible (indicates tab loaded)
             await this.commodityCode_Input_i.waitFor({ state: 'visible', timeout: 10000 });
